@@ -36,43 +36,43 @@ Gambar 8. Use case diagram • UC-01..05 • Autentikasi disertakan semua UC.
 
 #### 4.1.5 Class diagram
 
-![class](../diagram/class.png)
+![class](class.png)
 
 Gambar 9. Class diagram domain • UC-01..05 • Pengembangan class diagram UTS.
 
 #### 4.1.6 Component diagram
 
-![component](../diagram/component.png)
+![component](component.png)
 
 Gambar 10. Component diagram • CRN-01 • Elips = antarmuka; putus-putus = required.
 
 #### 4.1.7 Package diagram
 
-![package](../diagram/package.png)
+![package](package.png)
 
 Gambar 11. Package diagram • QA-05 • Dependensi menuju domain.
 
 #### 4.1.8 Sequence diagram
 
-![sequence](../diagram/sequence.png)
+![sequence](sequence.png)
 
 Gambar 12. Sequence diagram finalisasi nilai • UC-05, QA-02 • Prasyarat: admin sudah login.
 
 #### 4.1.9 Activity diagram
 
-![activity](../diagram/activity.png)
+![activity](activity.png)
 
 Gambar 13. Activity diagram pendaftaran • UC-01, B2 • Swimlane per penanggung jawab.
 
 #### 4.1.10 State machine diagram
 
-![state](../diagram/state.png)
+![state](state.png)
 
 Gambar 14. State machine Pendaftaran • UC-01, UC-02, B1 • Event [guard] / effect.
 
 #### 4.1.11 Deployment diagram
 
-![deploy](../diagram/deploy.png)
+![deploy](deploy.png)
 
 Gambar 15. Deployment diagram • QA-03, QA-04 • Lokasi server masih asumsi.
 
@@ -92,19 +92,19 @@ Tabel 39. Gaya arsitektur dan pola desain terpilih
 
 #### Diagram gaya arsitektur terpilih
 
-![style](../diagram/style.png)
+![style](style.png)
 
 Gambar 16. Gaya arsitektur modular monolith • Acuan [1] • ASR-01.
 
 #### Diagram pola arsitektur terpilih
 
-![layer](../diagram/layer.png)
+![layer](layer.png)
 
 Gambar 17. Pola arsitektur Layered • Acuan [1] • Utuh = dependensi; putus = realisasi.
 
 #### Diagram kelas pola desain 1
 
-![p_state](../diagram/p_state.png)
+![p_state](p_state.png)
 
 Gambar 18. Diagram kelas pola State • B1 • Perilaku mengikuti status.
 
@@ -116,7 +116,7 @@ Gambar 19. Diagram kelas pola Strategy • QA-05 • Menghasilkan usulan penempa
 
 #### Diagram kelas pola desain 3
 
-![p_observer](../diagram/p_observer.png)
+![p_observer](p_observer.png)
 
 Gambar 20. Diagram kelas pola Observer • O3 • Notifikasi mengikuti event.
 
