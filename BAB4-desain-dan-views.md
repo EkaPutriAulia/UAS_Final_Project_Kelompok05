@@ -6,13 +6,13 @@ Arsitektur akhir meneruskan rancangan UTS: modular monolith berlapis dalam satu 
 
 #### 4.1.1 Diagram konteks
 
-![context](../diagram/context.png)
+![context](context.png)
 
 Gambar 6. Diagram konteks • T1 • Aktor dan sistem luar.
 
 #### 4.1.2 Gambar arsitektur perangkat lunak
 
-![arch](../diagram/arch.png)
+![arch](arch.png)
 
 Gambar 7. Blueprint arsitektur perangkat lunak • QA-01..05 • Panah = arah pemanggilan.
 
@@ -30,7 +30,7 @@ Tabel 38. Pemetaan views
 
 #### 4.1.4 Use case diagram
 
-![usecase](../diagram/usecase.png)
+![usecase](usecase.png)
 
 Gambar 8. Use case diagram • UC-01..05 • Autentikasi disertakan semua UC.
 
