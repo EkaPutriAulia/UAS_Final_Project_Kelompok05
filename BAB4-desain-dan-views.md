@@ -110,7 +110,7 @@ Gambar 18. Diagram kelas pola State • B1 • Perilaku mengikuti status.
 
 #### Diagram kelas pola desain 2
 
-![p_strategy](../diagram/p_strategy.png)
+![p_strategy](p_strategy.png)
 
 Gambar 19. Diagram kelas pola Strategy • QA-05 • Menghasilkan usulan penempatan.
 
